@@ -1,0 +1,33 @@
+{
+  "answers": [
+    {
+      "header": "部署方式",
+      "items": [
+        {
+          "letter": "A",
+          "label": "前后端一体化"
+        }
+      ]
+    },
+    {
+      "header": "角色层级",
+      "items": [
+        {
+          "letter": "A",
+          "label": "固定+扩展"
+        }
+      ]
+    },
+    {
+      "header": "任务看板",
+      "items": [
+        {
+          "letter": "A",
+          "label": "Kanban风格"
+        }
+      ]
+    }
+  ],
+  "raw": "部署方式: 前后端一体化\n角色层级: 固定+扩展\n任务看板: Kanban风格",
+  "ts": 1776290804791
+}
